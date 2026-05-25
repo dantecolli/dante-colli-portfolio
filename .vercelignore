@@ -1,0 +1,10 @@
+projects
+node_modules
+.next
+out
+.npm-cache
+npm-cache-vercel
+node-compile-cache
+screenshots
+*.log
+tsconfig.tsbuildinfo
